@@ -3,11 +3,7 @@
 Take-home project: a multi-warehouse inventory system with **checkout reservations**. When a customer proceeds to checkout, stock is held for **10 minutes**. If payment succeeds, the reservation is confirmed and stock is permanently decremented. If payment fails, the user cancels, or the timer expires, the hold is released and units become available again.
 
 ## Live demo
-
-> **Add your deployed URL here after publishing to Vercel.**
-
-Example: `https://your-app.vercel.app`
-
+https://allo-health-three.vercel.app/
 ---
 
 ## Features
